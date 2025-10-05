@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14"
+      xmlns="http://javafx.com/javafx/22.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.TipCalculatorController">
+    <padding><Insets topRightBottomLeft="18"/></padding>
+
+    <Label text="Tip Calculator" style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="120"/>
+            <ColumnConstraints halignment="LEFT" hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Bill Amount:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="billAmountField" promptText="0.00" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Tip %:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <HBox spacing="8" GridPane.rowIndex="1" GridPane.columnIndex="1">
+            <Slider fx:id="tipPercentSlider" prefWidth="220"/>
+            <Label fx:id="tipPercentLabel" minWidth="48"/>
+        </HBox>
+
+        <Label text="Tip:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="tipValueLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Total:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Label fx:id="totalValueLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+</VBox>

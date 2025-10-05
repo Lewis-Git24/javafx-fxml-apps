@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+out/
+
+# Build
+target/
+**/target/
+
+# OS junk
+.DS_Store
+Thumbs.db
